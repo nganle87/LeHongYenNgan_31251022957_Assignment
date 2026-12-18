@@ -1,0 +1,7 @@
+﻿Công việc,Số dòng trước,Số dòng sau,Lý do
+Xóa dòng trùng lặp,5000,5000,Loại bỏ 0 dòng trùng hoàn toàn
+Kiểm tra giá trị thiếu,5000,5000,Không có giá trị thiếu ở dữ liệu gốc
+Chuẩn hóa cột date,5000,5000,"Chuyển sang kiểu datetime, không có ngày không hợp lệ"
+Kiểm tra giá trị âm,5000,5000,Không phát hiện giá trị âm ở các biến số đã kiểm tra
+Kiểm tra ngoại lai,5000,5000,Giữ lại giá trị ngoại lai để tránh loại bỏ chiến dịch hợp lệ
+Xử lý CPA không xác định,5000,5000,Giữ NaN khi conversions bằng 0 vì không xác định được CPA
